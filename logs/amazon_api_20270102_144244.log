@@ -1,0 +1,25 @@
+2027-01-02 14:42:44,280 - INFO - Logging is configured. Log file: logs/amazon_api_20270102_144244.log
+2027-01-02 14:42:44,280 - INFO - All CSV files initialized.
+2027-01-02 14:42:44,280 - INFO - Starting product data check...
+2027-01-02 14:42:48,147 - INFO - Saved to product_data: boAt Nirvana Zenith Pro (2025) at 2999.0 INR, Rating: 3.9, Reviews: 2160
+2027-01-02 14:42:48,179 - INFO - Saved to product_details: boAt Nirvana Zenith Pro, 50dB Hybrid Adaptive ANC, Spatial Audio, Hi-Res Audio LDAC, 6Mics AI-ENx, 80 Hrs Battery, Bluetooth Earbuds, TWS Ear Buds Wireless Earphones with mic (Platinum Gold)
+2027-01-02 14:42:48,183 - INFO - Saved 1 new reviews for ASIN B0DXPL5XHF.
+2027-01-02 14:42:52,104 - INFO - Saved to product_data: Noise Air Clips Wireless Open Ear Earbuds with Chrome Finish at None INR, Rating: 3.2, Reviews: 1643
+2027-01-02 14:42:52,135 - INFO - Saved to product_details: Noise Air Clips Wireless Open Ear Earbuds with Chrome Finish, AirWave™ Technology,Up-to 40H Playtime, Dual Device Pairing, Quad Mic with ENC,12mm Driver,BTv5.4 (Pearl Black)
+2027-01-02 14:42:52,139 - INFO - Saved 0 new reviews for ASIN B0DGV56J6G.
+2027-01-02 14:42:52,755 - ERROR - API Error for ASIN 	B0DN171184: 404 - {"status":"ERROR","request_id":"e4113b36-bdf4-4eb6-a9be-ff225b14ab87","error":{"message":"Product not found","code":404}}
+2027-01-02 14:42:52,756 - WARNING - No data found for boAt Nirvana Ion ANC Pro (ASIN: 	B0DN171184)
+2027-01-02 14:42:53,298 - ERROR - API Error for ASIN B0DHH96NBB: 404 - {"status":"ERROR","request_id":"68c8b94b-10d6-4803-831d-4ef6b0bcbd70","error":{"message":"Product not found","code":404}}
+2027-01-02 14:42:53,299 - WARNING - No data found for Noise Newly Launched Air Buds Pro 6 (ASIN: B0DHH96NBB)
+2027-01-02 14:42:53,878 - ERROR - API Error for ASIN 	B0DBHD2F5R: 404 - {"status":"ERROR","request_id":"c2d737db-4ec9-457c-9310-fdb489600bf5","error":{"message":"Product not found","code":404}}
+2027-01-02 14:42:53,879 - WARNING - No data found for boAt Nirvana Ivy (ASIN: 	B0DBHD2F5R)
+2027-01-02 14:42:59,202 - INFO - Saved to product_data: Noise Newly Launched Air Clips 2 at None INR, Rating: 2.8, Reviews: 722
+2027-01-02 14:42:59,233 - INFO - Saved to product_details: Noise Newly Launched Air Clips 2 Wireless Open Ear Earbuds with Clip Design, AirWave™ Technology,Up-to 40H Playtime, Dual Device Pairing, ENC,12mm Driver,BTv5.3 (Frost Black)
+2027-01-02 14:42:59,237 - INFO - Saved 1 new reviews for ASIN 	B0F673HNLP.
+2027-01-02 14:42:59,941 - ERROR - API Error for ASIN B0DQKY3R84: 404 - {"status":"ERROR","request_id":"b6495c8c-b0e0-4446-934b-e78bc6d4356c","error":{"message":"Product not found","code":404}}
+2027-01-02 14:42:59,942 - WARNING - No data found for boAt Nirvana X TWS (2025) (ASIN: B0DQKY3R84)
+2027-01-02 14:43:03,663 - INFO - Saved to product_data: Noise Newly Launched Air Buds 6 at None INR, Rating: 3.4, Reviews: 163
+2027-01-02 14:43:03,693 - INFO - Saved to product_details: Noise Newly Launched Air Buds 6 in-Ear Bluetooth TWS - AI Enabled Smartbuds, ANC (up to 32db), Personalised App, in-Ear Detection, Voice Control, Google Fast Pair, BT v5.3(Pebble Grey)
+2027-01-02 14:43:03,698 - INFO - Saved 1 new reviews for ASIN B0DGV55W2K.
+2027-01-02 14:43:04,478 - ERROR - API Error for ASIN B0DHHDW7FV: 404 - {"status":"ERROR","request_id":"3307aafe-e73c-4e68-bfb9-8ef31a45e257","error":{"message":"Product not found","code":404}}
+2027-01-02 14:43:04,479 - WARNING - No data found for Noise Newly Launched Air Buds Pro 6 in Ear Truly Wireless Earbuds with Hybrid ANC (up to 49dB) (ASIN: B0DHHDW7FV)
